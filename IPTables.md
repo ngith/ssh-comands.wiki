@@ -1,6 +1,6 @@
 # БАЗОВЫЕ КОНФИГУРАЦИИ IPTABLES НА CENTOS 6
 
-`iptables -F
+iptables -F
 iptables -A INPUT -p tcp --tcp-flags ALL NONE -j DROP
 iptables -A INPUT -p tcp ! --syn -m state --state NEW -j DROP
 iptables -A INPUT -p tcp --tcp-flags ALL ALL -j DROP
@@ -12,4 +12,4 @@ iptables -I INPUT -m state --state ESTABLISHED,RELATED -j ACCEPT
 iptables -P OUTPUT ACCEPT
 iptables -P INPUT DROP
 iptables -L -n
-iptables-save | sudo tee /etc/sysconfig/iptables`
+iptables-save | sudo tee /etc/sysconfig/iptables
