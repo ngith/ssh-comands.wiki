@@ -25,3 +25,5 @@ iptables -P INPUT DROP
 iptables -L -n
 
 iptables-save | sudo tee /etc/sysconfig/iptables
+
+[Источник](http://www.8host.com/blog/bazovye-konfiguracii-iptables-na-centos-6/)
